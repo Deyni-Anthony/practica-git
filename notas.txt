@@ -1,3 +1,4 @@
 "Hola Git" 
-"Segunda l¡nea" 
-"L¡nea desde la rama prueba" 
+"Segunda lÂ¡nea" 
+"LÂ¡nea desde la rama prueba" 
+LÃ­nea desde GitHub
